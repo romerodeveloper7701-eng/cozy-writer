@@ -22,6 +22,7 @@ a menos que te lo pida explícitamente:
 - `src/features/lampara/` (efecto lámpara, posición del caret)
 - `src/features/audio/` (Web Audio API, sonidos y mezclador)
 - `src/features/almacenamiento/` (IndexedDB, autosave)
+- `src/features/editor/` (el área de escritura y su estado)
 
 Si un cambio tuyo necesita tocar esas carpetas, dime qué cambiarías
 y por qué, y espera a que yo lo haga.
